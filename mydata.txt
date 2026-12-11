@@ -2,4 +2,4 @@ TC001 - Pass
 TC002 - Fail
 TC003 - Pass
 TC004 - Blocked
-TC005 - Pass
+TC005 - Fail
